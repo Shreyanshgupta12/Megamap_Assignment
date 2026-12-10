@@ -1,0 +1,14 @@
+What I would add with more time
+-------------------------------
+- Real backend API and user login (JWT authentication)
+- Add and edit claims directly from the dashboard
+- Pagination for large claim lists
+- Date range filter (e.g. filter by Oct, Nov, Dec 2026)
+- Column sorting (by date, claim number, city, or status)
+- Export filtered claims to CSV
+- Status history view showing who changed each claim and when
+- Unit tests for filtering, summary counts, and status transitions
+
+AI tools used
+-------------
+Antigravity (Gemini/Claude) was used to generate the first draft; I reviewed and understood the code.
